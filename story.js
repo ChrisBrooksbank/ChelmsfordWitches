@@ -15,7 +15,7 @@ chapters.forEach(([name],i)=>{
 })
 function controls(){
  $('#prev').disabled=!chapter
- $('#next').disabled=chapter===6&&beat===1
+ $('#next').disabled=chapter===chapters.length-1&&beat===1
  toggle.innerHTML=!chapter?'':playing?'<svg width="14" height="18" stroke="currentColor" stroke-width="4"><path d="M3 1V17M11 1V17"/></svg>':play
  toggle.setAttribute('aria-label',playing?'Pause':ended?'Replay':'Play')
  document.body.classList.toggle('paused',!!chapter&&!playing)
@@ -23,7 +23,7 @@ function controls(){
 function go(i,b=0,run=true){
  chapter=i;beat=b;playing=!!i&&run;ended=false
  const c=chapters[i]
- const date=!b&&i===1?'Essex · 1560–1645':!b&&i===6?'1604–1645':c[5]
+ const date=!b&&i===1?'Essex · 1560–1645':!b&&i===6?'1604–1645':i===7?(b?'24 June 1736':'1646–1712'):c[5]
  voice.pause()
  track=(i-1)*2+b
  fallback=false
@@ -34,11 +34,11 @@ function go(i,b=0,run=true){
   sceneSound()
  }
  document.body.classList.toggle('reading',!!i)
- Array.from(art.children).forEach((img,j)=>img.classList.toggle('show',j===(beat?[0,2,1,3,8,5,4][i]:c[1])))
+ Array.from(art.children).forEach((img,j)=>img.classList.toggle('show',j===(beat?[0,2,1,3,8,5,4,0][i]:c[1])))
  Array.from(nav.children).forEach((btn,j)=>{btn.classList.toggle('active',i===j);btn.setAttribute('aria-current',i===j?'step':'false')})
  main.innerHTML='<section>'+(i?
  '<div class="tag">'+date+'</div><h2>'+c[2+b]+'</h2><p id="caption"></p><button class="study">Case notes & transcript &nbsp; +</button><div class="transport"><input type="range" aria-label="Passage position" min="0" max="1000" value="0"><small></small></div>':
- '<div class="tag">Essex, England &nbsp; · &nbsp; 1560–1645</div><h1>The Chelmsford<br><em>Witch Trials</em></h1><p>Long before Matthew Hopkins came to court, Essex women faced accusations of witchcraft. Their stories survive in the Chelmsford records.</p><button class="primary">'+play+'Begin the story</button><div class="runtime">AI narration &nbsp; · &nbsp; '+clock(tracks.reduce((t,x)=>t+x.duration,0))+' min</div>')+'</section>'
+ '<div class="tag">Essex, England &nbsp; · &nbsp; 1560–1736</div><h1>The Chelmsford<br><em>Witch Trials</em></h1><p>These women were not witches. How did neighbours come to blame them for illness and death, and why did the courts believe them?</p><button class="primary">'+play+'Begin the story</button><div class="runtime">AI narration &nbsp; · &nbsp; '+clock(tracks.reduce((t,x)=>t+x.duration,0))+' min</div>')+'</section>'
  $('main button').onclick=i?()=>notes(i):()=>go(1)
  controls()
  camera=chapter && !reduced.matches ? art.querySelector('.show').getAnimations().find(a=>a.animationName==='drift') : null
@@ -53,7 +53,7 @@ function panel(content){
 $('#menu').onclick=()=>{
  panel('<div class="tag">Chapters</div><br>'+chapters.map(([name],i)=>'<button><small>0'+i+'</small>'+(i?chapters[i][4]:name)+'</button>').join('')+'<button>History &amp; sources</button>')
  document.querySelectorAll('article button').forEach((btn,i)=>btn.onclick=()=>{
- if(i===7)sources()
+ if(i===chapters.length)sources()
  else{dialog.close();go(i)}
  })
 }
@@ -104,7 +104,7 @@ main.addEventListener('input',event=>{
 function advance(){
  if(!playing)return
  if(!beat)go(chapter,1)
- else if(chapter<6)go(chapter+1)
+ else if(chapter<chapters.length-1)go(chapter+1)
  else{
   playing=false;ended=true
   seconds=tracks[track].duration

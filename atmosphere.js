@@ -50,7 +50,7 @@ function sceneSound(){
  score.connect(master)
  wind.setTargetAtTime(.055,now,.8)
  stream.setTargetAtTime(chapter===3?.032:.004,now,.6)
- const bell=[220,293.66,246.94,220,329.63,293.66,196][chapter]
+ const bell=[220,293.66,246.94,220,329.63,293.66,196,220][chapter]
  for(const [ratio,level] of [[1,.047],[2.01,.017],[2.72,.009],[4.07,.005]])note(now,bell*ratio,bell*ratio,level,9/Math.sqrt(ratio))
  for(let k=0;k<10;k++){
   const at=now+2+k*7

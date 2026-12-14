@@ -1,6 +1,6 @@
 # The Chelmsford Witch Trials
 
-An illustrated, narrated history of selected witchcraft prosecutions at the Chelmsford assizes, 1560–1645. Six chapters run for 7 minutes 16 seconds.
+An illustrated, narrated history of selected witchcraft prosecutions at the Chelmsford assizes, 1560–1645. An epilogue follows the end of English witchcraft prosecutions through 1736. Seven chapters run for 10 minutes 47 seconds.
 
 ![An imagined Tudor woman looking across the river at sunset](assets/0.webp)
 
@@ -21,6 +21,12 @@ The Essex Record Office calendar summarises assize documents held at The Nationa
 | July 1645 | [Elizabeth Clarke](https://www.essexarchivesonline.co.uk/Result_Details.aspx?DocID=340878) and [Joan Rowle](https://www.essexarchivesonline.co.uk/Result_Details.aspx?DocID=341058) |
 
 The account of the 1566 pamphlet follows [The early modern context, pp. 24–26](https://www.routledge.com/rsc/downloads/9781315726755_Witchcraft.pdf#page=15). The publisher selected and framed the testimony. Stories about familiars are presented as claims in print.
+
+## Why the accusations mattered
+
+The accused could not harm anyone by magic. The story asks how a household loss, an argument or a request for food could become grounds for persecution. It considers prejudice against women, leading questions, the pressures behind confessions and the choices made by neighbours who defended the accused. See [The National Archives on witchcraft and community](https://www.nationalarchives.gov.uk/education/teaching-resources/early-modern-witch-trials-witchcraft-and-community/).
+
+The epilogue distinguishes the end of the East Anglian hunt from the decline of English prosecutions. [Jane Wenham’s 1712 case](https://www.hertsmemories.org.uk/content/herts-history/towns-and-villages/walkern/jane-wenham-of-walkern-1712) took place at Hertford, outside Essex. See also [Brian Levack on the decline of prosecutions](https://academic.oup.com/edited-volume/34335/chapter-abstract/291375410) and [UK Parliament on repeal](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/overview/witchcraft/).
 
 ## Context and interpretation
 

@@ -1,29 +1,33 @@
 const tracks=[
   {
-    "duration": 60.456,
+    "duration": 72.36,
     "cues": [
       [
         0.0,
+        "The women in these records were not witches. No one can kill a neighbour with a curse. Yet a court could sentence a woman to death for doing just that."
+      ],
+      [
+        11.904,
         "Among the witnesses against Elizabeth Clarke at Chelmsford in 1645 was Matthew Hopkins, the man remembered as the Witchfinder General."
       ],
       [
-        10.368,
+        22.272,
         "His title sounds official. Parliament never appointed him. And by the time he appeared, Essex courts had heard accusations of witchcraft for generations."
       ],
       [
-        22.8,
+        34.704,
         "Go back eighty-five years, to the early reign of Elizabeth the First. Imagine a child falling ill soon after a quarrel between neighbours."
       ],
       [
-        33.12,
+        45.024,
         "For people who believed a curse could cause sickness, a quarrel might suddenly look like evidence."
       ],
       [
-        39.96,
+        51.864,
         "How did a village dispute reach Chelmsford? Usually twice a year, judges travelled from London to hear serious cases in county towns."
       ],
       [
-        50.808,
+        62.712,
         "These sittings were called assizes. In July 1560, one of the women who came before the court here was Joan Haddon."
       ]
     ]
@@ -75,7 +79,7 @@ const tracks=[
     ]
   },
   {
-    "duration": 30.0,
+    "duration": 69.696,
     "cues": [
       [
         0.0,
@@ -83,16 +87,28 @@ const tracks=[
       ],
       [
         10.008,
-        "In the pamphlet, her grandmother gives her a cat named Sathan. Elizabeth asks the cat for riches, and eighteen sheep appear."
+        "In the pamphlet, her grandmother gives her a cat named Sathan. It speaks to Elizabeth in a strange voice. She asks for riches, and a flock of sheep appears."
       ],
       [
-        20.088,
-        "The sheep make a wonderful story. For the name of the child at the centre of her prosecution, we have to turn back to the court file."
+        23.112,
+        "The pamphlet gives us a talking cat and a flock of sheep. The court record gives us the name of a sick child. Why did the tale of the cat make sense to readers?"
+      ],
+      [
+        35.496,
+        "Many Christians believed the Devil could act through people. An ordinary animal could be mistaken for a spirit sent to help a neighbour do harm."
+      ],
+      [
+        46.368,
+        "Some clergy taught that women were especially open to temptation. That prejudice made women easier to accuse. Men, too, faced charges of witchcraft."
+      ],
+      [
+        59.472,
+        "In print, a story from one village could travel far beyond it. A reader who had never met Elizabeth could now picture her as a threat."
       ]
     ]
   },
   {
-    "duration": 28.272,
+    "duration": 47.568,
     "cues": [
       [
         0.0,
@@ -105,6 +121,14 @@ const tracks=[
       [
         19.104,
         "The court record says that Agnes confessed. It tells us almost nothing about the circumstances in which she spoke."
+      ],
+      [
+        28.272,
+        "The pamphlet describes a judge asking Agnes when the spirit last took blood from her. Listen to what that question assumes."
+      ],
+      [
+        37.752,
+        "Give any date at all, and you seem to agree that a spirit came. The judge had put the very thing he needed to prove into the question."
       ]
     ]
   },
@@ -177,18 +201,22 @@ const tracks=[
     ]
   },
   {
-    "duration": 25.512,
+    "duration": 36.576,
     "cues": [
       [
         0.0,
-        "Think of the hands in that dairy. The servants knew how to make cheese. Someone had to explain why their work had come to nothing."
+        "Imagine the cost of losing a batch of cheese to a household that relied on it. There was a real loss here, and a temptation to find someone to blame."
       ],
       [
-        10.44,
-        "The court file preserves the explanation that put Joan in danger. It leaves the actual cause of the trouble a mystery."
+        10.944,
+        "The servants could say what happened to the milk. How could Joan possibly prove that she had done nothing to it from a distance?"
       ],
       [
-        19.536,
+        20.04,
+        "It was for her accusers to show how she had caused the loss. Asking Joan to explain a failed batch would turn that responsibility upside down."
+      ],
+      [
+        30.6,
         "Joan pleaded not guilty. On this charge, the jury agreed."
       ]
     ]
@@ -227,7 +255,7 @@ const tracks=[
     ]
   },
   {
-    "duration": 29.664,
+    "duration": 39.648,
     "cues": [
       [
         0.0,
@@ -239,7 +267,65 @@ const tracks=[
       ],
       [
         19.32,
-        "In the archive, the word witch comes easily to the people making accusations. Look a little closer, and you can read the women's names."
+        "The death of a child deserved compassion. Holding Elizabeth Clarke responsible for it by magic was a grave injustice."
+      ],
+      [
+        28.92,
+        "We know that people could make a different choice. In other English towns, neighbours put their names to statements defending women accused of witchcraft."
+      ]
+    ]
+  },
+  {
+    "duration": 64.536,
+    "cues": [
+      [
+        0.0,
+        "How did the hunts end? Even while Hopkins was active, a clergyman named John Gaule publicly challenged his methods."
+      ],
+      [
+        9.504,
+        "By 1647 the great East Anglian hunt was over. English courts continued to hear accusations for decades."
+      ],
+      [
+        19.128,
+        "Increasingly, judges questioned what witnesses could really prove. A judge could believe in the Devil and still fear sending an innocent person to the gallows."
+      ],
+      [
+        30.648,
+        "Consider a case just across the Essex border, in Hertfordshire. A man said that Jane Wenham had asked him for turnips because she had nothing to eat."
+      ],
+      [
+        42.024,
+        "He turned her away. Later, he lost sheep. In his account, her hunger became a reason to suspect her of revenge."
+      ],
+      [
+        52.368,
+        "In 1712 the judge urged the jury to acquit Jane. The jury convicted her. The judge halted the execution, and Queen Anne pardoned her."
+      ]
+    ]
+  },
+  {
+    "duration": 54.456,
+    "cues": [
+      [
+        0.0,
+        "On the twenty-fourth of June 1736, the old English law against witchcraft ceased to apply."
+      ],
+      [
+        7.704,
+        "The new law punished people for pretending to have magical powers. It could change what a court would hear. It could not erase a belief from every household."
+      ],
+      [
+        19.704,
+        "Think back to Jane Wenham. Her neighbour could only guess why his sheep had died. He had heard from Jane herself what she needed. Food."
+      ],
+      [
+        31.704,
+        "People who feared witchcraft could sincerely believe they were protecting their neighbours. That conviction gave them no right to persecute one."
+      ],
+      [
+        41.976,
+        "At Chelmsford, Agnes Waterhouse and Elizabeth Clarke lost their lives. We can remember them by their names, and refuse the accusation that followed them to the gallows."
       ]
     ]
   }
