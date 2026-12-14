@@ -169,3 +169,4 @@ article button{font-size:23px;text-align:left}
  nav button:first-child span{left:0}
  nav button:last-child span{right:0}
 }
+@media(max-width:360px){.tag{letter-spacing:.11em;gap:12px}}

@@ -5,7 +5,7 @@ const play='<svg width="16" height="18" fill="currentColor" viewBox="0 0 16 18">
 $('#prev').innerHTML=$('#next').innerHTML=arrow
 let chapter=0,beat=0,playing=false,ended=false
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
-for(let i=0;i<9;i++)art.insertAdjacentHTML('beforeend','<img alt="" src="assets/'+i+'.webp">')
+for(let i=0;i<10;i++)art.insertAdjacentHTML('beforeend','<img alt="" src="assets/'+i+'.webp">')
 chapters.forEach(([name],i)=>{
  const btn=document.createElement('button')
  btn.innerHTML='<span>'+(i?'<b>'+chapters[i][5].slice(-4)+'</b>':'')+name+'</span>'
@@ -23,6 +23,7 @@ function controls(){
 function go(i,b=0,run=true){
  chapter=i;beat=b;playing=!!i&&run;ended=false
  const c=chapters[i]
+ const date=!b&&i===1?'Essex · 1560–1645':!b&&i===6?'1604–1645':c[5]
  voice.pause()
  track=(i-1)*2+b
  fallback=false
@@ -36,8 +37,8 @@ function go(i,b=0,run=true){
  Array.from(art.children).forEach((img,j)=>img.classList.toggle('show',j===(beat?[0,2,1,3,8,5,4][i]:c[1])))
  Array.from(nav.children).forEach((btn,j)=>{btn.classList.toggle('active',i===j);btn.setAttribute('aria-current',i===j?'step':'false')})
  main.innerHTML='<section>'+(i?
- '<div class="tag">'+c[5]+'</div><h2>'+c[2+b]+'</h2><p id="caption"></p><button class="study">Case notes & transcript &nbsp; +</button><div class="transport"><input type="range" aria-label="Passage position" min="0" max="1000" value="0"><small></small></div>':
- '<div class="tag">Essex, England &nbsp; · &nbsp; 1560–1645</div><h1>The Chelmsford<br><em>Witch Trials</em></h1><p>Meet the women accused of witchcraft in Essex through the records of their trials at Chelmsford.</p><button class="primary">'+play+'Begin the story</button><div class="runtime">AI narration &nbsp; · &nbsp; '+clock(tracks.reduce((t,x)=>t+x.duration,0))+' min</div>')+'</section>'
+ '<div class="tag">'+date+'</div><h2>'+c[2+b]+'</h2><p id="caption"></p><button class="study">Case notes & transcript &nbsp; +</button><div class="transport"><input type="range" aria-label="Passage position" min="0" max="1000" value="0"><small></small></div>':
+ '<div class="tag">Essex, England &nbsp; · &nbsp; 1560–1645</div><h1>The Chelmsford<br><em>Witch Trials</em></h1><p>Long before Matthew Hopkins came to court, Essex women faced accusations of witchcraft. Their stories survive in the Chelmsford records.</p><button class="primary">'+play+'Begin the story</button><div class="runtime">AI narration &nbsp; · &nbsp; '+clock(tracks.reduce((t,x)=>t+x.duration,0))+' min</div>')+'</section>'
  $('main button').onclick=i?()=>notes(i):()=>go(1)
  controls()
  camera=chapter && !reduced.matches ? art.querySelector('.show').getAnimations().find(a=>a.animationName==='drift') : null
@@ -196,4 +197,3 @@ function animate(now){
  }
 }
 requestAnimationFrame(animate)
-
