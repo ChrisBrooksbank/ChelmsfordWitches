@@ -14,7 +14,7 @@ const courtScene=(()=>{
   [.48,'The clerk’s table','The indictment concerns William Fynee’s death. The questions about the cat survive in print. A pamphlet publisher chose which words readers would see.'],
   [.77,'Agnes Waterhouse','Agnes was about 64. The gaoler lifts her head covering and the attorney questions her again. Imagine trying to answer with strangers inspecting your face.']
  ]
- const frames=[.74,.42,.29,.76,.29,.72,.29,.76,.49,.67,.75,.51]
+ const frames=[.74,.74,.42,.29,.76,.29,.72,.29,.76,.49,.67,.75,.51]
  let index=-1,focus=.5,drag=null,resume=false,hiddenPause=false
  function look(x){
   focus=x

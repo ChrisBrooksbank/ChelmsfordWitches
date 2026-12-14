@@ -10,7 +10,7 @@ const wenham=reference('https://www.hertsmemories.org.uk/content/herts-history/t
 const decline=reference('https://academic.oup.com/edited-volume/34335/chapter-abstract/291375410','Brian Levack · The decline of prosecutions')
 const repeal=reference('https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/overview/witchcraft/','UK Parliament · Witchcraft')
 const statute=reference('https://witchtrials.co.uk/act1736.html','The 1736 repeal · Statutory text')
-const pamphlet=reference('https://history.hanover.edu/courses/excerpts/260chelm.html','Hanover College · The 1566 pamphlet')
+const pamphlet=reference('https://history.hanover.edu/courses/excerpts/260chelm.html','The Examination and Confession of Certain Witches at Chelmsford in the County of Essex · Hanover College excerpts, 1566')
 const chapters=[
  ["Prologue",0],
  ["Witham",4,"Before Hopkins","A split verdict","Joan Haddon","4 July 1560",

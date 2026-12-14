@@ -10,9 +10,9 @@ Use the chapter timeline to jump to a case, the arrow keys to move between passa
 
 ## Enter the courtroom
 
-Open **Enter the courtroom** from the title screen, Chapters menu or either passage about Agnes Waterhouse. This optional 96-second scene pauses the main story. Drag the view to look across the room or select **Look around** to pause and examine the bench, the clerk and Agnes. The arrow keys move between lines or viewpoints. Return or Escape restores your place.
+Open **Enter the courtroom** from the title screen, Chapters menu or either passage about Agnes Waterhouse. This optional 103-second scene pauses the main story. Drag the view to look across the room or select **Look around** to pause and examine the bench, the clerk and Agnes. The arrow keys move between lines or viewpoints. Return or Escape restores your place.
 
-The scene adapts [the pamphlet account of 27 July 1566](https://history.hanover.edu/courses/excerpts/260chelm.html). It identifies the Queen’s attorney as the questioner and reports Agnes’s initial denial. Dialogue is modernised and abridged. The image, staging, sounds and synthetic voices are interpretive. The judge appears in red and the attorney speaks from outside the frame. The precise room layout, gestures and tone of voice are unknown.
+The scene adapts part two of [The Examination and Confession of Certain Witches at Chelmsford in the County of Essex](https://en.wikisource.org/wiki/The_Examination_and_Confession_of_certain_Witches_at_Chelmsford_in_the_County_of_Essex), printed in London in 1566 by William Powell for William Pickering. [Hanover College’s transcription](https://history.hanover.edu/courses/excerpts/260chelm.html) includes the exchange on 27 July. It identifies the Queen’s attorney as the questioner and reports Agnes’s initial denial. Dialogue is modernised and abridged. The image, staging, sounds and synthetic voices are interpretive. The judge appears in red and the attorney speaks from outside the frame. The precise room layout, gestures and tone of voice are unknown.
 
 ## Historical sources
 
