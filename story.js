@@ -57,6 +57,7 @@ function panel(content){
  $('article').innerHTML=content
  dialog.showModal();syncPlayback();dialog.scrollTop=0
 }
+$('#openAtlas').onclick=()=>exploreEssex()
 $('#menu').onclick=()=>{
  panel('<div class="tag">Chapters</div><br>'+chapters.map(([name],i)=>'<button><small>0'+i+'</small>'+(i?chapters[i][4]:name)+'</button>').join('')+'<button>History &amp; sources</button>')
  document.querySelectorAll('article button').forEach((btn,i)=>btn.onclick=()=>{
@@ -64,6 +65,8 @@ $('#menu').onclick=()=>{
  else{dialog.close();go(i)}
  })
  $('article').insertAdjacentHTML('beforeend','<button class="courtLink">Enter the courtroom ↗</button>')
+ $('article').insertAdjacentHTML('beforeend','<button id="mapLink">Map, verdicts &amp; Hansard ↗</button>')
+ $('#mapLink').onclick=()=>exploreEssex()
  $('.courtLink').onclick=()=>{dialog.close();enterCourt()}
 }
 $('#close').onclick=()=>dialog.close()

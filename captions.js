@@ -33,7 +33,7 @@ const tracks=[
     ]
   },
   {
-    "duration": 37.44,
+    "duration": 74.088,
     "cues": [
       [
         0.0,
@@ -50,6 +50,18 @@ const tracks=[
       [
         26.808,
         "Someone reading only the opening lines of the indictment might remember Joan as a witch. Read to the end, and the verdict changes her story."
+      ],
+      [
+        37.44,
+        "How many others faced accusations? The Essex Heritage Hub puts the number tried in Essex between 1560 and 1680 at three hundred and forty."
+      ],
+      [
+        49.416,
+        "One person could face several charges. For the shorter period from 1560 to 1603, one study counted three hundred and thirty-six indictments."
+      ],
+      [
+        62.352,
+        "Two hundred and six of those ended in guilty verdicts. That figure counts charges. Counting it as people would count some neighbours more than once."
       ]
     ]
   },
@@ -222,7 +234,7 @@ const tracks=[
     ]
   },
   {
-    "duration": 74.136,
+    "duration": 112.368,
     "cues": [
       [
         0.0,
@@ -246,10 +258,26 @@ const tracks=[
       ],
       [
         50.544,
+        "In the spring of 1645, Hopkins and Stearne also used a water test called swimming. A bound person was put into water."
+      ],
+      [
+        61.392,
+        "Some believed that the water of baptism would reject anyone who had turned to the Devil. So they took floating as a sign of guilt."
+      ],
+      [
+        70.896,
+        "Sinking could count in your favour. You did not have to drown to be thought innocent. But you could drown."
+      ],
+      [
+        79.56,
+        "Assize judges ordered the men to stop. Nothing about the way a body floats can tell us whether someone has committed a crime."
+      ],
+      [
+        88.776,
         "On the seventeenth of July 1645, the Chelmsford assizes heard a charge against Elizabeth Clarke. She stood accused of causing the death of John Edwards."
       ],
       [
-        62.784,
+        101.016,
         "The court record lists Hopkins and Stearne as witnesses. Elizabeth pleaded not guilty. The jury convicted her, and she was hanged."
       ]
     ]

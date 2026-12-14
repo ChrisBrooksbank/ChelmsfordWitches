@@ -1,6 +1,6 @@
 # The Chelmsford Witch Trials
 
-An illustrated, narrated history of selected witchcraft prosecutions at the Chelmsford assizes, 1560–1645. An epilogue follows the end of English witchcraft prosecutions through 1736. Seven chapters run for 10 minutes 50 seconds.
+An illustrated, narrated history of selected witchcraft prosecutions at the Chelmsford assizes, 1560–1645. An epilogue follows the end of English witchcraft prosecutions through 1736. Seven chapters run for 12 minutes 5 seconds.
 
 ![An imagined Tudor woman looking across the river at sunset](assets/0.webp)
 
@@ -13,6 +13,14 @@ Use the chapter timeline to jump to a case, the arrow keys to move between passa
 Open **Enter the courtroom** from the title screen, Chapters menu or either passage about Agnes Waterhouse. This optional 103-second scene pauses the main story. Drag the view to look across the room or select **Look around** to pause and examine the bench, the clerk and Agnes. The arrow keys move between lines or viewpoints. Return or Escape restores your place.
 
 The scene adapts part two of [The Examination and Confession of Certain Witches at Chelmsford in the County of Essex](https://en.wikisource.org/wiki/The_Examination_and_Confession_of_certain_Witches_at_Chelmsford_in_the_County_of_Essex), printed in London in 1566 by William Powell for William Pickering. [Hanover College’s transcription](https://history.hanover.edu/courses/excerpts/260chelm.html) includes the exchange on 27 July. It identifies the Queen’s attorney as the questioner and reports Agnes’s initial denial. Dialogue is modernised and abridged. The image, staging, sounds and synthetic voices are interpretive. The judge appears in red and the attorney speaks from outside the frame. The precise room layout, gestures and tone of voice are unknown.
+
+## Explore Essex
+
+Choose **Explore** for the historic county map, verdicts, the water ordeal and later Parliamentary debates. The slider visits six selected Chelmsford assizes between 1560 and 1645. The St Osyth case is an additional reading stop. For 1645, select either Manningtree or Leigh.
+
+[Essex Heritage Hub](https://heritage.essex.gov.uk/whats-new/2026/10/21/witchcraft-in-essex) reports 340 people tried in 1560–1680. [Kate Dumycz, table 1](https://www.witchtrials.co.uk/dumycz.pdf#page=8) counts 206 guilty verdicts among 336 indictments in 1560–1603. Multiple indictments can concern one person. The map is selective and cannot show the distribution of all accusations.
+
+The simplified [OS Boundary-Line historic county outline](https://services.arcgis.com/qHLhLQrcvEnxjtPr/arcgis/rest/services/OS_OpenBoundaryLine/FeatureServer/3) and approximate place locations are stored locally. Contains OS data © Crown copyright and database right 2026. [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 ## Historical sources
 

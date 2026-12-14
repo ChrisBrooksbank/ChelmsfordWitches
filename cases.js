@@ -11,11 +11,18 @@ const decline=reference('https://academic.oup.com/edited-volume/34335/chapter-ab
 const repeal=reference('https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/overview/witchcraft/','UK Parliament · Witchcraft')
 const statute=reference('https://witchtrials.co.uk/act1736.html','The 1736 repeal · Statutory text')
 const pamphlet=reference('https://history.hanover.edu/courses/excerpts/260chelm.html','The Examination and Confession of Certain Witches at Chelmsford in the County of Essex · Hanover College excerpts, 1566')
+const countyCount=reference('https://heritage.essex.gov.uk/whats-new/2026/10/21/witchcraft-in-essex','Essex Heritage Hub · Witchcraft in Essex')
+const verdicts=reference('https://www.witchtrials.co.uk/dumycz.pdf#page=8','Kate Dumycz · Essex indictments, table 1')
+const water=reference('https://blogs.loc.gov/law/2022/02/swimming-a-witch-evidence-in-17th-century-english-witchcraft-trials/','Library of Congress · Swimming a Witch')
+const lords=reference('https://api.parliament.uk/historic-hansard/lords/1951/may/03/fraudulent-mediums-bill','Hansard · Lords, 3 May 1951')
+const commons=reference('https://api.parliament.uk/historic-hansard/commons/1963/nov/21/witchcraft','Hansard · Commons, 21 November 1963')
+const osyth=reference('https://academic.oup.com/ehr/article-abstract/136/578/26/6121677','English Historical Review · St Osyth, 1582')
+const child=reference('https://uhra.herts.ac.uk/id/eprint/12437/1/executing.pdf#page=25','University of Hertfordshire · The testimony of Thomas Rabbet')
 const chapters=[
  ["Prologue",0],
  ["Witham",4,"Before Hopkins","A split verdict","Joan Haddon","4 July 1560",
  "English church courts had long punished acts understood as sorcery. In 1542, under Henry VIII, Parliament made certain forms of magic punishable by death. Parliament repealed that Act in 1547. Joan came to court in the interval before Elizabeth I’s new statute. The indictment calls Joan a common witch before naming Joan Bowltell and Thomas Emmerye among those she allegedly harmed. It also accuses her of obtaining money fraudulently.",
- "The verdict separates those claims. The archivist marks a possible pardon with a question mark, so Joan’s eventual punishment remains uncertain here.",archive(331225,"Joan Haddon · T/A 418/4/7"),courts,acts,war,repeal],
+ "The verdict separates those claims. The archivist marks a possible pardon with a question mark, so Joan’s eventual punishment remains uncertain here.",archive(331225,"Joan Haddon · T/A 418/4/7"),courts,acts,war,repeal,countyCount,verdicts],
  ["The pamphlet",1,"Elizabeth Francis","The spotted cat","Elizabeth Francis","26 July 1566",
  "The court calendar spells her surname Fraunces. The printed account uses Frauncis. Both place Elizabeth in Hatfield Peverel.",
  "William Pickering issued <em>The Examination and Confession of certaine Wytches</em> in three parts. Woodcuts and moralising verses guided readers through the accusations. A familiar was a spirit thought to serve a witch, often in the shape of an animal.",archive(332125,"Elizabeth Fraunces · T/A 418/10/21"),study,acts,pamphlet,community],
@@ -30,12 +37,12 @@ const chapters=[
  "The account names Stephen Clerke as the owner of the milk. The servants who worked with the milk appear together, unnamed. The entry records an acquittal on this particular accusation.",archive(331163,"Joan Deringe · T/A 418/51/58")],
  ["Manningtree",6,"Hopkins & Clarke","Joan Rowle","Two pleas at one assize","17 July 1645",
  "The 1645 hunt spread from Essex into Suffolk and Norfolk. Hopkins had local supporters, but no parliamentary commission. His associate John Stearne appears as Sterne in the Essex calendar. Both men are listed with Richard and Susan Edwards as witnesses against Elizabeth Clarke.",
- "Rachel North herself heads the list of witnesses in the case against Joan Rowle of Leigh. The court recorded a verdict of not guilty on that charge.",archive(340878,"Elizabeth Clarke · T/A 418/127/10"),archive(341058,"Joan Rowle · T/A 418/127/54"),war,law,community],
+ "Rachel North herself heads the list of witnesses in the case against Joan Rowle of Leigh. The court recorded a verdict of not guilty on that charge.",archive(340878,"Elizabeth Clarke · T/A 418/127/10"),archive(341058,"Joan Rowle · T/A 418/127/54"),war,law,community,water],
  ["Aftermath",8,"The doubters","What remained","How the hunts ended","1646–1736",
  "In 1646 John Gaule challenged witchfinders while still believing in witchcraft. Doubt about the reliability of a confession or a witness could change a trial even when belief in magic persisted.",
  "The case of Jane Wenham takes us outside Essex, to Hertford in 1712. A witness linked the death of his sheep to his refusal to give her food. That sequence tells us how suspicion formed. It gives us no reason to blame Jane.",
  "The Witchcraft Act 1735 took effect on 24 June 1736. It ended prosecutions for witchcraft itself in England and penalised claims to exercise magical powers. People continued to fear curses long after the courts stopped trying them.",
- war,decline,wenham,repeal,statute]
+ war,decline,wenham,repeal,statute,lords,commons]
 ]
 function notes(i){
  const c=chapters[i]

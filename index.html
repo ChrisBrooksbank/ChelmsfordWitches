@@ -7,13 +7,14 @@
 <link rel="preload" href="assets/0.webp" as="image">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="court.css">
+<link rel="stylesheet" href="atlas.css">
 </head>
 <body>
 <div id="art"></div><canvas aria-hidden="true"></canvas>
 <header>
 <button id="home" aria-label="Essex home">
 <svg width="39" viewBox="0 0 42 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4H38V23Q38 37 21 44Q4 37 4 23Z"/><g id="blade"><path d="M8 12Q18 16 29 11L28 16Q16 19 8 12ZM29 9V18M29 13H35"/></g><use href="#blade" y="8"/><use href="#blade" y="16"/></svg>Essex</button>
-<div class="tools"><button id="cc" aria-label="Subtitles" title="Subtitles" aria-pressed="true">CC</button><button id="sound" aria-label="Narration and ambience" aria-pressed="true"><span id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="state">Sound on</span></button><button id="menu">Chapters <svg width="23" height="16" stroke="currentColor" stroke-width="1.5"><path d="M0 3H23M0 12H23"/></svg></button></div>
+<div class="tools"><button id="openAtlas" aria-label="Explore Essex map, verdicts, water test and Hansard"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></svg>Explore</button><button id="cc" aria-label="Subtitles" title="Subtitles" aria-pressed="true">CC</button><button id="sound" aria-label="Narration and ambience" aria-pressed="true"><span id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="state">Sound on</span></button><button id="menu">Chapters <svg width="23" height="16" stroke="currentColor" stroke-width="1.5"><path d="M0 3H23M0 12H23"/></svg></button></div>
 </header>
 <main aria-live="polite"></main>
 <footer><nav aria-label="Journey"></nav><div id="controls"><button id="prev" aria-label="Previous passage"></button><button id="toggle"></button><button id="next" aria-label="Next passage"></button></div></footer>
@@ -21,7 +22,9 @@
 <audio id="voice" preload="auto" src="narration/0.mp3"></audio>
 <script src="captions.js"></script>
 <script src="atmosphere.js"></script>
+<script src="essex.js"></script>
 <script src="cases.js"></script>
+<script src="atlas.js"></script>
 <dialog id="court" aria-label="A reconstruction of the Chelmsford hearing">
  <div id="pan"><img alt="An imagined view from among the crowd. A judge in red sits to the left of a clerk with a quill. Agnes stands on the right." draggable="false" src="assets/court.webp"></div>
  <div class="lintel">
