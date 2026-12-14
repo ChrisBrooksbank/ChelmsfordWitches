@@ -1,12 +1,18 @@
 # The Chelmsford Witch Trials
 
-An illustrated, narrated history of selected witchcraft prosecutions at the Chelmsford assizes, 1560–1645. An epilogue follows the end of English witchcraft prosecutions through 1736. Seven chapters run for 10 minutes 47 seconds.
+An illustrated, narrated history of selected witchcraft prosecutions at the Chelmsford assizes, 1560–1645. An epilogue follows the end of English witchcraft prosecutions through 1736. Seven chapters run for 10 minutes 50 seconds.
 
 ![An imagined Tudor woman looking across the river at sunset](assets/0.webp)
 
 Open [index.html](index.html) locally in a modern browser. No installation or build step is needed. All media and fonts are local. The source links require an internet connection.
 
 Use the chapter timeline to jump to a case, the arrow keys to move between passages, or Space to pause and resume when the page has focus. **Case notes & transcript** pauses playback and opens the chapter text and references.
+
+## Enter the courtroom
+
+Open **Enter the courtroom** from the title screen, Chapters menu or either passage about Agnes Waterhouse. This optional 96-second scene pauses the main story. Drag the view to look across the room or select **Look around** to pause and examine the bench, the clerk and Agnes. The arrow keys move between lines or viewpoints. Return or Escape restores your place.
+
+The scene adapts [the pamphlet account of 27 July 1566](https://history.hanover.edu/courses/excerpts/260chelm.html). It identifies the Queen’s attorney as the questioner and reports Agnes’s initial denial. Dialogue is modernised and abridged. The image, staging, sounds and synthetic voices are interpretive. The judge appears in red and the attorney speaks from outside the frame. The precise room layout, gestures and tone of voice are unknown.
 
 ## Historical sources
 

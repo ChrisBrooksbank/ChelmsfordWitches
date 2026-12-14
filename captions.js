@@ -108,7 +108,7 @@ const tracks=[
     ]
   },
   {
-    "duration": 47.568,
+    "duration": 51.168,
     "cues": [
       [
         0.0,
@@ -124,11 +124,11 @@ const tracks=[
       ],
       [
         28.272,
-        "The pamphlet describes a judge asking Agnes when the spirit last took blood from her. Listen to what that question assumes."
+        "The pamphlet says the Queen\u2019s attorney asked Agnes when the cat took blood from her. Her first answer was never. He asked again, this time adding the word last."
       ],
       [
-        37.752,
-        "Give any date at all, and you seem to agree that a spirit came. The judge had put the very thing he needed to prove into the question."
+        41.376,
+        "Give any date at all, and you seem to agree that it happened. The question itself assumed the very thing the attorney needed to prove."
       ]
     ]
   },

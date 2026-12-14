@@ -40,6 +40,13 @@ function go(i,b=0,run=true){
  '<div class="tag">'+date+'</div><h2>'+c[2+b]+'</h2><p id="caption"></p><button class="study">Case notes & transcript &nbsp; +</button><div class="transport"><input type="range" aria-label="Passage position" min="0" max="1000" value="0"><small></small></div>':
  '<div class="tag">Essex, England &nbsp; · &nbsp; 1560–1736</div><h1>The Chelmsford<br><em>Witch Trials</em></h1><p>These women were not witches. How did neighbours come to blame them for illness and death, and why did the courts believe them?</p><button class="primary">'+play+'Begin the story</button><div class="runtime">AI narration &nbsp; · &nbsp; '+clock(tracks.reduce((t,x)=>t+x.duration,0))+' min</div>')+'</section>'
  $('main button').onclick=i?()=>notes(i):()=>go(1)
+ if(!i||i===3){
+  const enter=document.createElement('button')
+  enter.className='enter'
+  enter.innerHTML='Enter the courtroom <span aria-hidden="true">↗</span>'
+  enter.onclick=enterCourt
+  $('main button').after(enter)
+ }
  controls()
  camera=chapter && !reduced.matches ? art.querySelector('.show').getAnimations().find(a=>a.animationName==='drift') : null
  if(camera)camera.pause()
@@ -56,6 +63,8 @@ $('#menu').onclick=()=>{
  if(i===chapters.length)sources()
  else{dialog.close();go(i)}
  })
+ $('article').insertAdjacentHTML('beforeend','<button class="courtLink">Enter the courtroom ↗</button>')
+ $('.courtLink').onclick=()=>{dialog.close();enterCourt()}
 }
 $('#close').onclick=()=>dialog.close()
 dialog.onclick=e=>{if(e.target===dialog&&e.clientX<dialog.getBoundingClientRect().left)dialog.close()}
@@ -64,7 +73,7 @@ $('#next').onclick=()=>chapter&&!beat?go(chapter,1):go(chapter+1)
 $('#prev').onclick=()=>beat?go(chapter):go(chapter-1,chapter>1?1:0)
 toggle.onclick=()=>{if(ended)return go(1);playing=!playing;controls();syncPlayback()}
 document.onkeydown=e=>{
- if(dialog.open||e.target.type==='range')return
+ if(room.open||dialog.open||e.target.type==='range')return
  if(e.key==='ArrowRight')$('#next').click()
  if(e.key==='ArrowLeft')$('#prev').click()
  if(e.code==='Space'&&e.target===document.body){e.preventDefault();chapter?toggle.click():go(1)}
@@ -113,7 +122,7 @@ function advance(){
 }
 voice.onended=advance
 function syncPlayback(){
- const run=playing&&!dialog.open&&!document.hidden
+ const run=playing&&!room.open&&!dialog.open&&!document.hidden
  if(run&&sound)context?.resume()
  else context?.suspend()
  if(!run){voice.pause();return}
@@ -164,7 +173,7 @@ const motes=Array.from({length:46},()=>[Math.random(),Math.random(),Math.random(
 function animate(now){
  requestAnimationFrame(animate)
  const dt=Math.min(100,now-last);last=now
- if(dialog.open||document.hidden||chapter&&!playing)return
+ if(room.open||dialog.open||document.hidden||chapter&&!playing)return
  if(playing){
   if(fallback)seconds+=dt/1000
   else seconds=voice.currentTime

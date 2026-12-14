@@ -6,6 +6,7 @@
 <title>The Chelmsford Witch Trials | Essex, 1560–1736</title>
 <link rel="preload" href="assets/0.webp" as="image">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="court.css">
 </head>
 <body>
 <div id="art"></div><canvas aria-hidden="true"></canvas>
@@ -21,6 +22,31 @@
 <script src="captions.js"></script>
 <script src="atmosphere.js"></script>
 <script src="cases.js"></script>
+<dialog id="court" aria-label="A reconstruction of the Chelmsford hearing">
+ <div id="pan"><img alt="An imagined view from among the crowd. A judge in red sits to the left of a clerk with a quill. Agnes stands on the right." draggable="false" src="assets/court.webp"></div>
+ <div class="lintel">
+  <button id="leave" autofocus>← Return</button>
+  <div>Chelmsford · 27 July 1566<small>Reconstruction</small></div>
+  <button id="hear" aria-pressed="true">Sound on</button>
+ </div>
+ <div class="gallery">
+  <div id="looks" hidden>
+   <button>The bench</button><button>The clerk</button><button>Agnes</button>
+  </div>
+  <div aria-live="polite" aria-atomic="true"><div id="who"></div><div id="line"></div></div>
+  <div class="deck">
+   <button id="backLine" aria-label="Previous line">↶</button>
+   <button id="listen" aria-label="Pause"></button>
+   <input id="position" type="range" aria-label="Courtroom position" min="0" max="95.73" step=".1" value="0">
+   <small id="elapsed"></small>
+   <button id="explore">Look around</button>
+  </div>
+  <a href="https://history.hanover.edu/courses/excerpts/260chelm.html" target="_blank" rel="noopener">Adapted from the 1566 pamphlet ↗</a>
+ </div>
+ <audio preload="metadata" src="narration/court.mp3"></audio>
+</dialog>
+<script src="hearing.js"></script>
+<script src="court.js"></script>
 <script src="story.js"></script>
 </body></html>
 

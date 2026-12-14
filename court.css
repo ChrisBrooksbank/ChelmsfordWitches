@@ -1,0 +1,61 @@
+.enter,.courtLink{color:var(--gold)}
+.enter{margin-left:24px;font-size:15px;gap:7px;min-height:38px}
+.enter:hover{color:white}
+.reading .enter{font-size:14px}
+#court{margin:0;padding:0;position:fixed;inset:0;border:0;border-radius:0;max-width:none;max-height:none;width:100%;height:100dvh;background:#071516;color:var(--cream);overflow:hidden}
+#pan,#pan:after{position:absolute;inset:0;overflow:hidden}
+#pan{touch-action:none;cursor:grab;user-select:none;bottom:12%}
+#pan img{height:100%;min-width:112%;object-fit:cover;object-position:center 32%;transition:transform 1.45s cubic-bezier(.22,.65,.25,1);pointer-events:none}
+#pan.dragging{cursor:grabbing}
+.dragging img{transition:none!important}
+#pan:after{content:"";background:linear-gradient(#000b,transparent 25%,transparent 52%,#071516 100%)}
+.lintel,.deck,#looks:not([hidden]){display:flex;align-items:center;justify-content:space-between}
+.lintel{position:absolute;inset:4% 4% auto;text-align:center;font:clamp(20px,2vw,34px) Display;text-shadow:0 2px 6px #000}
+.lintel small,#who{display:block;font:12px Sans;letter-spacing:.19em;color:var(--gold);text-transform:uppercase;margin-top:5px}
+.lintel button,.deck button,#looks button{font:15px Sans;min-height:42px;border:1px solid #ffe8bb66;border-radius:28px;padding:0 18px;background:#06151699}
+.gallery{position:absolute;bottom:3.6%;width:min(92%,820px);left:50%;transform:translateX(-50%);text-align:center;text-shadow:0 2px 6px #000}
+#line{margin:12px auto 18px;font:clamp(23px,min(2.35vw,3.7vh),36px)/1.13 Display;text-wrap:balance;min-height:3.39em}
+#looks:not([hidden]){justify-content:center;gap:10px;margin-bottom:20px}
+#looks [aria-pressed=true],#listen{background:var(--gold);color:#04191c}
+.deck{gap:14px}
+#backLine,#listen{padding:0;width:42px;font-size:22px}
+#position{margin:0;flex:1;min-width:0;height:36px;accent-color:var(--gold);cursor:pointer}
+#elapsed{font-variant-numeric:tabular-nums}
+.gallery a{display:inline-block;color:#e5cfa9;font-size:13px;margin-top:15px;text-underline-offset:4px}
+@media(max-width:1050px){
+ .enter,.reading .enter{margin-left:13px;font-size:13px}
+ .reading .study{font-size:14px}
+}
+@media(max-width:650px){
+ .primary{padding:0 16px;font-size:14px;gap:9px}
+ .enter,.reading .enter{margin-left:10px;font-size:12px;gap:3px}
+ .reading .study{font-size:12px}
+ .lintel{font-size:17px;top:3%}
+ .lintel small,#who{font-size:10px;letter-spacing:.12em}
+ .lintel button,.deck button,#looks button{font-size:12px;min-height:36px;padding:0 10px}
+ #listen,#backLine{width:36px}
+ .deck,#looks:not([hidden]){gap:6px}
+ #elapsed{display:none}
+ #pan{bottom:22%}
+ #line{min-height:4.52em;font-size:clamp(19px,5.7vw,26px)}
+ #looks:not([hidden]){margin-bottom:10px}
+ .gallery a{font-size:12px}
+}
+@media(max-width:360px){
+ .primary{font-size:12px;padding:0 11px}
+ .enter,.reading .enter{font-size:11px;margin-left:6px}
+ .lintel{font-size:14px}
+ .lintel button{padding:0 6px}
+ .reading .study{font-size:11px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .gallery{bottom:2%;width:85%}
+ #line{font:16px/1.2 Sans;min-height:2.4em;margin:6px auto}
+ #who,.lintel small{font-size:10px}
+ .lintel{top:2%;font-size:18px}
+ .deck button,.lintel button,#looks button{font-size:12px;min-height:32px}
+ #backLine,#listen{width:32px}
+ .gallery a{margin-top:2px;font-size:11px}
+ #looks:not([hidden]){margin-bottom:5px}
+ .runtime{display:none}
+}
